@@ -47,6 +47,11 @@ texture.dynamic;
                  0, 255, 0, 255,
                  0, 0, 255, 255]);
 
+> // To only update a region of the texture
+
+    texture.setData(pixelData, face, level, x, y, width, height);
+
+
 ### Destroy
 
 texture.destroy();
